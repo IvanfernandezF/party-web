@@ -1,0 +1,4 @@
+1. Instala Node.js
+2. En esta carpeta: npm install && npm start
+3. Abre http://localhost:3000
+Para amigos fuera de tu casa: sube la carpeta a un hosting Node (Render, Railway) o VPS.
